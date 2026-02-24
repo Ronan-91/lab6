@@ -18,6 +18,7 @@ public class Set2<T> extends SetSecondary<T> {
 
     /*
      * Private members --------------------------------------------------------
+     * Angelo Blair, Jon Reed
      */
 
     /**
